@@ -28,7 +28,7 @@ class TestEncode:
 
     def test_spaces_unchanged(self):
         """Les espaces doivent rester intacts."""
-        assert encode("hello world") == "uryyb jubyr"
+        assert encode("hello world") == "uryyb jbeyq"
 
     def test_special_chars_unchanged(self):
         """Les caractères spéciaux restent inchangés."""
